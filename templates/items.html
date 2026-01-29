@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SCRAP BAZAR - Items</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4fff4;
+            margin: 0;
+        }
+
+        header {
+            background: green;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .items {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        img {
+            width: 100%;
+            height: 120px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SCRAP BAZAR</h1>
+    <p>Check Current Scrap Rates</p>
+</header>
+
+<div class="items">
+
+    <div class="card">
+        <img src="https://i.imgur.com/8y1PqJb.jpg" alt="Iron">
+        <h3>Iron</h3>
+        <p>Rate: Rs 180/kg</p>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/tj9aVZC.jpg" alt="Plastic">
+        <h3>Plastic</h3>
+        <p>Rate: Rs 70/kg</p>
+    </div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/3yI3Q7H.jpg" alt="PET">
+        <h3>PET</h3>
+        <p>Rate: Rs 120/kg</p>
+    </div>
+
+</div>
+
+</body>
+</html>

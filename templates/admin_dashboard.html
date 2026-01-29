@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>📊 Admin Dashboard</h2>
+    <p>Total Bookings: <b>{{ total_bookings }}</b></p>
+
+    <table border="1" width="100%" cellpadding="8">
+        <tr>
+            <th>Item</th>
+            <th>Count</th>
+        </tr>
+
+        {% for item, count in item_stats %}
+        <tr>
+            <td>{{ item }}</td>
+            <td>{{ count }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+{% endblock %}

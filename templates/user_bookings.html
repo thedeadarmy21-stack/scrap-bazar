@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>🧾 Your Bookings</h2>
+
+    <table border="1" width="100%" cellpadding="8">
+        <tr>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Date</th>
+            <th>Address</th>
+        </tr>
+
+        {% for b in bookings %}
+        <tr>
+            <td>{{ b[0] }}</td>
+            <td>{{ b[1] }}</td>
+            <td>{{ b[2] }}</td>
+            <td>{{ b[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+{% endblock %}

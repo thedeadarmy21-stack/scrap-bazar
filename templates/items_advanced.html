@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SCRAP BAZAR</title>
+    <style>
+        body { background: #f4fff4; font-family: Arial; margin: 0; }
+        header { background: green; color: white; padding: 20px; text-align: center; }
+        .items { display: flex; flex-wrap: wrap; justify-content: center; margin: 20px; }
+        .card { background: white; width: 200px; margin: 10px; padding: 15px; border-radius: 10px; box-shadow: 0 0 10px gray; text-align: center; }
+        img { width: 100%; height: 120px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+<header>
+<p>
+    <a href="/booking" style="color:white; text-decoration:underline;">
+        Book Scrap Pickup
+    </a>
+</p>
+
+    <h2>Welcome {{ username }}</h2>
+    <p>SCRAP BAZAR – Today Rates</p>
+</header>
+
+<div class="items">
+    {% for item in items %}
+    <div class="card">
+        <img src="{{ item[2] }}">
+        <h3>{{ item[0] }}</h3>
+        <p>Rate: Rs {{ item[1] }}/kg</p>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>

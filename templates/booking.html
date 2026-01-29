@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>📦 Book Scrap Pickup</h2>
+
+    <form method="POST" action="/book_pickup">
+        Name:<br>
+        <input name="username"><br><br>
+
+        Item:<br>
+        <input name="item"><br><br>
+
+        Quantity:<br>
+        <input name="quantity"><br><br>
+
+        Pickup Date:<br>
+        <input type="date" name="pickup_date"><br><br>
+
+        Address:<br>
+        <textarea name="address"></textarea><br><br>
+
+        <button type="submit">Book Pickup</button>
+    </form>
+</div>
+
+{% endblock %}
